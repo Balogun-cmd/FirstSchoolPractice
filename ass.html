@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1100px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: #000;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        /* Left Side */
+        .left {
+            background: #111;
+            padding: 50px;
+            color: #fff;
+        }
+
+        .left h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+
+        label {
+            font-size: 14px;
+        }
+
+        .input-box {
+            width: 100%;
+            margin: 10px 0 20px 0;
+        }
+
+        .input-box input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #444;
+            border-radius: 5px;
+            background: transparent;
+            color: white;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 14px;
+            background: #003ad6;
+            border: none;
+            border-radius: 5px;
+            color: #fff;
+            margin: 15px 0;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .below-text {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+        }
+
+        .google-btn {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background: #fff;
+            border-radius: 30px;
+            border: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        /* Right Side */
+        .right {
+            position: relative;
+        }
+
+        .right img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.65);
+        }
+
+        .right .text-box {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: #fff;
+        }
+
+        .right .text-box h1 {
+            font-size: 35px;
+            font-weight: 700;
+        }
+
+        .right .text-box p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        @media (max-width: 900px) {
+            .container {
+                width: 95%;
+                grid-template-columns: 1fr;
+                height: auto;
+            }
+            .left {
+                padding: 30px;
+            }
+            .right {
+                height: 300px;
+                display: block;
+            }
+            .right img {
+                height: 100%;
+            }
+            .right .text-box h1 {
+                font-size: 28px;
+            }
+            .right .text-box p {
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .left h2 {
+                font-size: 22px;
+            }
+            label {
+                font-size: 13px;
+            }
+            .btn, .google-btn {
+                padding: 12px;
+            }
+            .right {
+                height: 230px;
+            }
+        }
+            .right {
+                display: none;
+            }
+        
+    
+        /* Dark/Light Mode Toggle */
+        .toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: #fff;
+            padding: 8px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        body.light-mode {
+            background: #f5f5f5;
+        }
+        body.light-mode .container {
+            background: #fff;
+        }
+        body.light-mode .left {
+            background: #f9f9f9;
+            color: #000;
+        }
+        body.light-mode .input-box input {
+            color: #000;
+            border: 1px solid #ccc;
+        }
+        body.light-mode .btn {
+            background: #003ad6;
+            color: #fff;
+        }
+        body.light-mode .google-btn {
+            background: #eee;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="left">
+        <h2>LOGIN</h2>
+
+        <label>Email</label>
+        <div class="input-box">
+            <input type="email" placeholder="Type Email">
+        </div>
+
+        <label>Password</label>
+        <div class="input-box">
+            <input type="password" placeholder="Type password">
+        </div>
+
+        <button class="btn">Log in</button>
+
+        <div class="below-text">
+            <span>Forgotten password?</span>
+            <span>Sign up</span>
+        </div>
+
+        <button class="google-btn">Continue with Google</button>
+    </div>
+
+    <div class="right">
+        <img src="your-image.jpg" alt="Student Image">
+        <div class="text-box">
+            <h1>AURA MOTORS</h1>
+            <p>OFFICIAL WEB APP</p>
+        </div>
+    </div>
+</div>
+
+    <script>
+        const toggle = document.createElement('div');
+        toggle.className = 'toggle';
+        toggle.innerText = 'Light Mode';
+        document.body.appendChild(toggle);
+
+        toggle.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+            toggle.innerText = document.body.classList.contains('light-mode') ? 'Dark Mode' : 'Light Mode';
+        });
+    </script>
+    <script>
+        const toggle = document.createElement('div');
+        toggle.className = 'toggle';
+        toggle.innerText = 'Light Mode';
+        document.body.appendChild(toggle);
+
+        toggle.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+            toggle.innerText = document.body.classList.contains('light-mode') ? 'Dark Mode' : 'Light Mode';
+        });
+
+        // FORM VALIDATION
+        const emailInput = document.querySelector('input[type="email"]');
+        const passInput = document.querySelector('input');
+        

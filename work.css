@@ -1,0 +1,265 @@
+:root {
+  --bg: #0f172a;
+  --accent: #22c55e;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* container */
+.container {
+  width: 1280px; /* fixed laptop width */
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* header */
+.site-header {
+  background: rgba(15, 23, 42, 0.85);
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+.nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav a.active,
+.nav a:hover {
+  color: var(--accent);
+}
+
+/* hero */
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  padding: 60px 0;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.accent {
+  color: var(--accent);
+}
+.lead {
+  color: var(--muted);
+  max-width: 60ch;
+}
+.hero-image img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid var(--accent);
+  object-fit: cover;
+  margin-top: 20px;
+}
+
+/* technologies section */
+.tech {
+  margin-top: 50px;
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+.tech .accent {
+  font-weight: bold;
+}
+
+/* footer */
+.site-footer {
+  margin-top: 60px;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.9);
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.site-footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+/* about section */
+.about {
+  padding: 60px 0;
+  text-align: center;
+  max-width: 800px;
+}
+.about h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+.about p {
+  margin-bottom: 16px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.about-image {
+  margin-top: 30px;
+}
+.about-image img {
+  width: 250px;
+  height: 250px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 4px solid var(--accent);
+}
+
+/* contact section */
+.contact {
+  padding: 60px 0;
+  max-width: 700px;
+  text-align: center;
+}
+.contact h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+.contact p {
+  margin-bottom: 30px;
+  color: var(--muted);
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: var(--text);
+}
+.form-group input,
+.form-group textarea {
+  padding: 12px;
+  border: 1px solid var(--muted);
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #1e293b;
+  color: var(--text);
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.btn {
+  padding: 12px 20px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+.btn:hover {
+  background: #16a34a;
+}
+
+/* projects section */
+.projects {
+  padding: 60px 0;
+  text-align: center;
+}
+.projects h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--accent);
+}
+.projects .subtitle {
+  margin-bottom: 40px;
+  color: var(--muted);
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* fixed 3-column grid */
+  gap: 20px;
+}
+.project-card {
+  background: #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 15px;
+  transition: transform 0.2s ease;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+}
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+.project-card h3 {
+  margin-bottom: 6px;
+  color: var(--text);
+}
+.project-card p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* stats section */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 40px 0;
+  text-align: center;
+}
+.stats h3 {
+  font-size: 2rem;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.stats p {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* lock layout on mobile */
+section, header, footer, .project-card, .about, .contact, .hero {
+  min-width: 1280px;
+}
